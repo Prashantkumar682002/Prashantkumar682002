@@ -1,6 +1,5 @@
 
 # 💫 Hi 👋, I am Prashant Kumar 
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
 
 Email Me 👉 ✉️ **monty682002@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
